@@ -1,0 +1,13 @@
+TA-linux-auth-cim (CIM add-on for Linux authentication)
+Copyright 2026 Nikhil Chawla
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This add-on is an independent project. It is not affiliated with, endorsed by or
+supported by Splunk LLC. Splunk is a trademark of Splunk LLC. Linux is the
+registered trademark of Linus Torvalds in the U.S. and other countries. Other
+names are the trademarks of their owners and are used here only to describe what
+the add-on works with.
+
+The patterns are written from the log messages of the programs named in the
+README. The add-on contains no code or configuration from other Splunk add-ons.

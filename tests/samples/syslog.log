@@ -1,0 +1,3 @@
+Jan  1 10:00:00 host1 sshd[31]: Connection from 192.0.2.10 port 50001 on 192.0.2.20 port 22
+Jan  1 10:00:00 host1 sshd[32]: Disconnected from invalid user mallory 192.0.2.11 port 50004 [preauth]
+Jan  1 10:00:00 host1 systemd[1]: Unit example.service entered failed state.

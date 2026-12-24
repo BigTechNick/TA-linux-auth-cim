@@ -1,0 +1,2 @@
+type=USER_MGMT msg=audit(1767283200.101:101): pid=9 uid=0 auid=1001 ses=5 msg='op=add-user-to-group grp="wheel" acct="jdoe" exe="/usr/sbin/usermod" hostname=host1 addr=? terminal=pts/0 res=success'
+type=USER_MGMT msg=audit(1767283200.102:102): pid=9 uid=0 auid=1001 ses=5 msg='op=add-user-to-shadow-group grp="wheel" acct="jdoe" exe="/usr/sbin/usermod" hostname=host1 addr=? terminal=pts/0 res=success'
